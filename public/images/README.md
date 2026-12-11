@@ -1,0 +1,1 @@
+Replace the placeholder PNGs in this folder with the final exported assets. The JSX currently references them from the public root (`/filename.png`) to match the original Figma export paths. Move them into subfolders only if you also update those `src` paths.

@@ -1,0 +1,1 @@
+The transparent PNG files in this directory are intentional placeholders matching the paths in the Figma export. Replace each with its real exported image, keeping the filename unchanged.\n
